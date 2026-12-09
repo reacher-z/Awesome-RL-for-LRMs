@@ -383,6 +383,7 @@ We organize the survey into five main sections:
 
 | Date | Name | Title | Paper | Github |
 |:-:|:-:|:-|:-:|:-:|
+| 2026-07 | `LP-SFT` | LP-SFT: Keeping Plausible Alternatives Alive in Supervised Fine-Tuning | [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2607.04733) | - |
 | 2025-10 | `ASPO` | ASPO: Asymmetric Importance Sampling Policy Optimization | [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/pdf/2510.06062) | [![GitHub Stars](https://img.shields.io/github/stars/wizard-III/Archer2.0?style=for-the-badge&logo=github&label=GitHub&color=black)](https://github.com/wizard-III/Archer2.0) |
 | 2025-09 | `CE-GPPO` | CE-GPPO: Coordinating Entropy via Gradient-Preserving Clipping Policy Optimization in Reinforcement Learning | [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://www.arxiv.org/pdf/2509.20712) | [![GitHub Stars](https://img.shields.io/github/stars/Kwai-Klear/CE-GPPO?style=for-the-badge&logo=github&label=GitHub&color=black)](https://github.com/Kwai-Klear/CE-GPPO) |
 | 2025-09 | `CDE` | CDE: Curiosity-Driven Exploration for Efficient Reinforcement Learning in Large Language Models | [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2509.09675) | - |

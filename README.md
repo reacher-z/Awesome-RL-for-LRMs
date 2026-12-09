@@ -348,6 +348,7 @@ We organize the survey into five main sections:
 
 | Date | Name | Title | Paper | Github |
 |:-:|:-:|:-|:-:|:-:|
+| 2026-07 | `LP-SFT` | LP-SFT: Keeping Plausible Alternatives Alive in Supervised Fine-Tuning | [Paper](https://arxiv.org/abs/2607.04733) | - |
 | 2025-09 | `BRIDGE` | Beyond Two-Stage Training: Cooperative SFT and RL for LLM Reasoning | [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/pdf/2509.06948) | [![GitHub Stars](https://img.shields.io/github/stars/ChanLiang/BRIDGE?style=for-the-badge&logo=github&label=GitHub&color=black)](https://github.com/ChanLiang/BRIDGE) |
 | 2025-09 | `HPT` | Towards a Unified View of Large Language Model Post-Training | [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/pdf/2509.04419) | [![GitHub Stars](https://img.shields.io/github/stars/TsinghuaC3I/Unify-Post-Training?style=for-the-badge&logo=github&label=GitHub&color=black)](https://github.com/TsinghuaC3I/Unify-Post-Training) |
 | 2025-08 | `DFT` | On the Generalization of SFT: A Reinforcement Learning Perspective with Reward Rectification | [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/pdf/2508.05629) | [![GitHub Stars](https://img.shields.io/github/stars/yongliang-wu/DFT?style=for-the-badge&logo=github&label=GitHub&color=black)](https://github.com/yongliang-wu/DFT) |

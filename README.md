@@ -248,6 +248,7 @@ We organize the survey into five main sections:
 
 | Date | Name | Title | Paper | Github |
 |:-:|:-:|:-|:-:|:-:|
+| 2026-08 | `Aspire` | Aspire: Can Models Self-Evolve from Vague Goals? | [Paper](https://arxiv.org/abs/2608.31111) | - |
 | 2025-09 | `Vision-Zero` | Vision-Zero: Scalable VLM Self-Improvement via Strategic Gamified Self-Play | [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2509.25541) | [![GitHub Stars](https://img.shields.io/github/stars/wangqinsi1/Vision-Zero?style=for-the-badge&logo=github&label=GitHub&color=black)](https://github.com/wangqinsi1/Vision-Zero) |
 | 2025-08 | `Co-Reward` | Co-Reward: Self-supervised Reinforcement Learning for Large Language Model Reasoning via Contrastive Agreement | [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2508.00410) | [![GitHub Stars](https://img.shields.io/github/stars/tmlr-group/Co-Reward?style=for-the-badge&logo=github&label=GitHub&color=black)](https://github.com/tmlr-group/Co-Reward) |
 | 2025-08 | `SQLM` | Self-Questioning Language Models | [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2508.03682) | [![GitHub Stars](https://img.shields.io/github/stars/lili-chen/self-questioning-lm?style=for-the-badge&logo=github&label=GitHub&color=black)](https://github.com/lili-chen/self-questioning-lm) |
